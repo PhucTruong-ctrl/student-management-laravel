@@ -1,69 +1,54 @@
-# QLSV-KyNangNghe
+# Student Management System
 
-A student management system foundation built with Laravel and React.
+Foundation for a student management system built with Laravel and React. Currently provides authentication and profile management with a clean architecture for extension.
 
-## Tech Stack
-
-- Laravel 12
-- React 19 with Inertia.js
-- TypeScript
-- Tailwind CSS
-- SQLite/MySQL
-
-## Current Features
+## Features
 
 - User authentication (login, register, password reset)
 - Profile management
 - Session handling
 - Email verification
+- Role-based structure ready for extension
+
+## Tech Stack
+
+- **Backend:** Laravel 12, PHP 8.2+
+- **Frontend:** React 19, TypeScript, Inertia.js
+- **Styling:** Tailwind CSS
+- **Database:** SQLite or MySQL
 
 ## Requirements
 
-- PHP 8.2 or later
-- Composer
-- Node.js 18 or later
-- npm or yarn
+- PHP 8.2 or higher
+- Composer 2.x
+- Node.js 18+
 
 ## Installation
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/PhucTruong-ctrl/QLSV-KyNangNghe.git
-   cd QLSV-KyNangNghe
+   git clone https://github.com/PhucTruong-ctrl/student-management-laravel.git
+   cd student-management-laravel
    ```
 
-2. Install PHP dependencies:
+2. Install dependencies:
    ```sh
    composer install
-   ```
-
-3. Install JavaScript dependencies:
-   ```sh
    npm install
    ```
 
-4. Set up environment:
+3. Configure environment:
    ```sh
    cp .env.example .env
    php artisan key:generate
-   ```
-
-5. Run migrations:
-   ```sh
    php artisan migrate
    ```
 
-## Running the Application
+## Usage
 
-Development mode:
+Start the development server:
 ```sh
 composer run dev
-```
-
-Or run separately:
-```sh
-php artisan serve
-npm run dev
 ```
 
 Access at `http://localhost:8000`
@@ -72,14 +57,13 @@ Access at `http://localhost:8000`
 
 ```
 app/
-  Http/Controllers/  - Request handlers
-  Models/           - Eloquent models
+  Http/Controllers/   - Request handlers
+  Models/             - Eloquent models
 resources/
-  js/               - React components
-  views/            - Blade templates
+  js/                 - React components
 routes/
-  web.php           - Web routes
-  auth.php          - Authentication routes
+  web.php             - Web routes
+  auth.php            - Auth routes
 ```
 
 ## License
